@@ -7,8 +7,8 @@
   <meta name="description" content="Portfolio of Leonardo Ferretti, Graphic and Web Designer: visual identities, responsive websites, UX/UI, illustration and storyboard.">
   <meta name="theme-color" content="#0a0a0a">
   <meta property="og:title" content="Leonardo Ferretti — Portfolio">
-  <meta property="og:description" content="Graphic & Web Designer · UX/UI · Illustration · Storyboard">
-  <meta property="og:image" content="assets/images/ux-ui/ux-ui-01.webp">
+  <meta property="og:description" content="Graphic &amp; Web Designer · UX/UI · Illustration · Storyboard">
+  <meta property="og:image" content="https://leonardoferretti-lab.github.io/Portfolio/assets/images/ux-ui/ux-ui-01.webp">
   <meta property="og:locale" content="en_GB">
   <meta property="og:locale:alternate" content="it_IT">
   <link rel="alternate" hreflang="en" href="./">
@@ -24,11 +24,27 @@
 </head>
 <body>
 
-<!-- Icons (inline SVG sprite) -->
+<!-- Icons (inline SVG sprite) and the gold stroke of the name frame -->
 <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
-  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5h2.6l1.4 4-2 1.4a12 12 0 0 0 6.5 6.5l1.4-2 4 1.4v2.6a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></symbol>
-  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 6.5 8.5 7 8.5-7"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <defs>
+    <linearGradient id="gold-line" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1eddc"/>
+      <stop offset=".35" stop-color="#b6a766"/>
+      <stop offset=".65" stop-color="#8a7d4a"/>
+      <stop offset="1" stop-color="#d1c592"/>
+    </linearGradient>
+    <linearGradient id="gold-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6f1da"/>
+      <stop offset=".5" stop-color="#d6c88e"/>
+      <stop offset="1" stop-color="#9d8d53"/>
+    </linearGradient>
+  </defs>
+  <!-- Contact marks: solid glyphs filled with gold, as on the closing slide -->
+  <symbol id="c-phone" viewBox="0 0 24 24"><path d="M6.6 3.5h2.6l1.4 4-2 1.4a12 12 0 0 0 6.5 6.5l1.4-2 4 1.4v2.6a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></symbol>
+  <symbol id="c-mail" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11A1.5 1.5 0 0 1 4.5 5Zm-.3 1.9L12 12.7l7.8-5.8v1.7L12 14.4 4.2 8.6Z"/></symbol>
+  <symbol id="c-linkedin" viewBox="0 0 24 24"><path d="M8.1 5.6a2.1 2.1 0 1 1-4.2 0 2.1 2.1 0 0 1 4.2 0ZM4.1 9h3.8v11H4.1Zm6.1 0h3.6v1.7c.7-1.2 2.1-2 3.9-2 3 0 4.1 1.9 4.1 5V20h-3.8v-5.6c0-1.5-.4-2.5-1.8-2.5-1.5 0-2.4 1-2.4 2.8V20h-3.6Z"/></symbol>
+  <symbol id="c-behance" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M1.5 6h5.6c2.4 0 3.9 1.1 3.9 3 0 1.2-.6 2-1.6 2.4 1.4.4 2.2 1.4 2.2 2.9 0 2.3-1.8 3.7-4.5 3.7H1.5Zm3.1 2.4v2.4h2.2c.9 0 1.4-.4 1.4-1.2s-.5-1.2-1.4-1.2Zm0 4.6v2.9h2.5c1 0 1.6-.5 1.6-1.45S8.1 13 7.1 13Z"/><path fill-rule="evenodd" d="M22.1 14.4h-6.3c.1 1.4 1 2.3 2.4 2.3.9 0 1.6-.4 1.9-1.1h1.9c-.5 1.8-2 2.9-3.9 2.9-2.5 0-4.2-1.8-4.2-4.3s1.7-4.4 4.1-4.4c2.5 0 4.1 1.8 4.1 4.3Zm-6.2-1.5h4.3c-.1-1.2-.9-2-2.1-2s-2 .8-2.2 2Z"/><path d="M15.4 6.6h5.6v1.5h-5.6Z"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
   <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
   <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
   <symbol id="i-prev" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
@@ -67,10 +83,10 @@
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Main navigation" data-nav>
       <ul>
-        <li><a href="#chi-sono">About</a></li>
-        <li><a href="#percorso">Background</a></li>
         <li><a href="#ux-ui">UX/UI</a></li>
         <li><a href="#illustrazione">Illustration</a></li>
+        <li><a href="#chi-sono">About</a></li>
+        <li><a href="#percorso">Background</a></li>
         <li><a class="site-nav__cta" href="#contatti">Contact</a></li>
       </ul>
     </nav>
@@ -79,189 +95,73 @@
 
 <main id="main">
 
-  <!-- ============ HERO ============ -->
-  <section class="hero" id="top" aria-labelledby="hero-title">
-    <div class="container hero__inner">
-      <h1 class="hero__title" id="hero-title">
-        <span class="frame hero__frame hero__frame--small"><span class="text-gold">Portfolio</span></span>
-        <span class="frame hero__frame hero__frame--name"><span class="text-gold">Leonardo Ferretti</span></span>
-      </h1>
-      <p class="tab tab--down hero__tab"><span>Graphic &amp; Web Designer</span><span class="hero__tab-sep" aria-hidden="true"> · </span><span>UX/UI · Illustration</span></p>
-      <p class="hero__lead">
-        I design visual identities, websites and illustrations that bring creativity and strategy together:
-        clear, consistent images designed to communicate.
-      </p>
-      <div class="hero__actions">
-        <a class="btn btn--gold" href="#ux-ui">Explore my work</a>
-        <a class="btn btn--ghost" href="#contatti">Get in touch</a>
+  <!-- ============ THE TWO DOORS ============ -->
+  <section class="doors" id="top" aria-labelledby="hero-title">
+    <div class="doors__stage">
+      <div class="doors__name">
+        <h1 class="doors__title" id="hero-title">
+          <span class="doors__frame">
+            <svg class="doors__line" aria-hidden="true" focusable="false"><rect x="0" y="0" width="100%" height="100%" rx="16" ry="16" pathLength="1"/></svg>
+            <span class="text-gold">Leonardo Ferretti</span>
+          </span>
+        </h1>
+        <p class="tab tab--down doors__tab"><span>Graphic &amp; Web Designer</span><span class="doors__tab-sep" aria-hidden="true"> · </span><span>UX/UI · Illustration</span></p>
+        <p class="doors__lead">I design visual identities, websites and illustrations that bring creativity and strategy together: clear, consistent images designed to communicate.</p>
       </div>
+
+      <a class="door door--ux" href="#ux-ui">
+        <span class="door__media"><img src="assets/images/ritagli/naive-shore-sito.webp" alt="" width="778" height="510" fetchpriority="high" decoding="async"></span>
+        <span class="door__label">
+          <span class="door__title">UX/UI &amp; Web Design</span>
+          <span class="door__meta">4 projects <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></span>
+        </span>
+      </a>
+
+      <a class="door door--ill" href="#illustrazione">
+        <span class="door__media"><img src="assets/images/lezioni-americane/lezioni-americane-01.webp" alt="" width="3000" height="2250" fetchpriority="high" decoding="async"></span>
+        <span class="door__label">
+          <span class="door__title">Illustration &amp; Storyboard</span>
+          <span class="door__meta">5 projects <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></span>
+        </span>
+      </a>
+      <span class="doors__seam doors__seam--top" aria-hidden="true"></span>
+      <span class="doors__seam doors__seam--bottom" aria-hidden="true"></span>
     </div>
-    <a class="hero__scroll" href="#chi-sono" aria-label="Scroll to About me"><span aria-hidden="true"></span></a>
   </section>
 
-  <!-- ============ ABOUT + CONTACTS ============ -->
-  <section class="section" id="chi-sono" aria-labelledby="about-title">
-    <div class="container bento bento--about">
-      <article class="card about reveal">
-        <figure class="about__photo">
-          <img src="assets/images/profilo.jpg" alt="Portrait of Leonardo Ferretti" width="900" height="900" loading="lazy" decoding="async">
-        </figure>
-        <div class="about__body">
-          <h2 class="label" id="about-title">About me</h2>
-          <p class="about__intro">
-            I'm a Graphic and Web Designer with an academic background in Graphic Design &amp; Multimedia
-            and an audiovisual foundation.
-          </p>
-          <p>
-            I specialize in visual identity design, responsive website design and development, and the creation of
-            digital content for web and social media. Video editing and storyboarding complete the way I work:
-            every project starts from an approach that integrates creativity and strategy, to shape images that are
-            not just beautiful, but clear and effective. I also bring AI tools such as Claude into my workflow, to
-            speed up research, copywriting and prototyping, while the design choices remain my own.
-          </p>
+  <!-- ============ CHAPTER 1 · UX/UI ============ -->
+  <section class="chapter chapter--ux" id="ux-ui" aria-labelledby="ux-title">
+    <div class="container">
+      <header class="chapter__head">
+        <div class="chapter__title-wrap">
+          <h2 class="chapter__title" id="ux-title"><span class="frame chapter__frame">UX/UI &amp; Web Design</span></h2>
+          <p class="tab tab--down chapter__tab">4 projects</p>
         </div>
-      </article>
-
-      <aside class="card contacts reveal" aria-labelledby="contacts-title">
-        <h2 class="label" id="contacts-title">Contacts</h2>
-        <ul class="contact-list">
-          <li><a href="tel:+393342391671"><span class="contact-list__icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>+39 334 239 1671</a></li>
-          <li><a href="mailto:gm.leonardo.ferretti@gmail.com"><span class="contact-list__icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>gm.leonardo.ferretti<wbr>@gmail.com</a></li>
-          <li><a href="https://www.linkedin.com/in/leonardo-ferretti-lf" target="_blank" rel="noopener"><span class="contact-list__icon contact-list__icon--txt" aria-hidden="true">in</span>leonardo-ferretti-lf<span class="visually-hidden"> (LinkedIn, opens in a new tab)</span></a></li>
-          <li><a href="https://www.behance.net/leonardferrett" target="_blank" rel="noopener"><span class="contact-list__icon contact-list__icon--txt" aria-hidden="true">Bē</span>behance.net/leonardferrett<span class="visually-hidden"> (Behance, opens in a new tab)</span></a></li>
-        </ul>
-      </aside>
-    </div>
-  </section>
-
-  <!-- ============ BACKGROUND ============ -->
-  <section class="section" id="percorso" aria-labelledby="path-title">
-    <div class="container">
-      <header class="section-head reveal">
-        <h2 class="section-head__title" id="path-title">Background</h2>
-        <p class="section-head__lead">From film directing to web design: a journey that starts from the moving image and leads to digital design.</p>
+        <div class="chapter__intro">
+          <p class="chapter__lead">Websites, landing pages and digital identities designed around the people who will use them: clear hierarchies, readable content and a visual language consistent with the brand.</p>
+          <nav class="chapter__index" aria-label="UX/UI projects">
+            <ul>
+              <li><a href="#demo-it">Demo IT</a></li>
+              <li><a href="#naive-shore">Naive Shore</a></li>
+              <li><a href="#studio-lupi">Studio Lupi &amp; Associati</a></li>
+              <li><a href="#weopera">Weopera landing page</a></li>
+            </ul>
+          </nav>
+        </div>
       </header>
 
-      <div class="bento bento--three">
-        <article class="card reveal" aria-labelledby="edu-title">
-          <h3 class="label" id="edu-title">Education</h3>
-          <ol class="timeline">
-            <li class="timeline__item">
-              <div class="timeline__meta"><strong>LABA</strong><span>2019 – 2023</span><span>Florence</span></div>
-              <div class="timeline__body">
-                <h4>Graphic Design &amp; Multimedia</h4>
-                <p>Bachelor's degree programme at the Libera Accademia di Belle Arti, focused on graphic design, web design, UX/UI, digital video, 3D animation and multimedia technologies for the creation of integrated visual projects across different media.</p>
-              </div>
-            </li>
-            <li class="timeline__item">
-              <div class="timeline__meta"><strong>SNCI</strong><span>2018 – 2019</span><span>Florence</span></div>
-              <div class="timeline__body">
-                <h4>National School of Independent Cinema</h4>
-                <p>Training focused on editing fundamentals, film grammar and directing, combined with studio shooting techniques.</p>
-              </div>
-            </li>
-            <li class="timeline__item">
-              <div class="timeline__meta"><strong>P. Petrocchi Art High School</strong><span>2013 – 2018</span><span>Pistoia</span></div>
-              <div class="timeline__body">
-                <h4>Art High School</h4>
-                <p>Audiovisual and Multimedia specialization.</p>
-              </div>
-            </li>
-          </ol>
-        </article>
-
-        <article class="card reveal" aria-labelledby="work-title">
-          <h3 class="label" id="work-title">Work experience</h3>
-          <ol class="timeline">
-            <li class="timeline__item">
-              <div class="timeline__meta"><strong>Weopera</strong><span>2024 – present</span><span>Buggiano</span></div>
-              <div class="timeline__body">
-                <h4>Graphic Design · Web Design</h4>
-                <p>Design and development of responsive websites, creation of graphic content and social media video editing, managing brand identity and digital communication.</p>
-              </div>
-            </li>
-            <li class="timeline__item">
-              <div class="timeline__meta"><strong>NewtonTrusth</strong><span>May – June 2026</span><span>Remote</span></div>
-              <div class="timeline__body">
-                <h4>Graphic Design · UX/UI</h4>
-                <p>Remote role focused on developing the visual identity, digital content and marketing materials for a premium luxury automotive platform.</p>
-              </div>
-            </li>
-            <li class="timeline__item">
-              <div class="timeline__meta"><strong>Freelance</strong><span>2023 – 2024</span></div>
-              <div class="timeline__body">
-                <h4>Graphic Design · Illustration</h4>
-                <p>Logo design and illustrated brand identities for events, festivals and private clients.</p>
-              </div>
-            </li>
-            <li class="timeline__item">
-              <div class="timeline__meta"><strong>Diaframma Srl</strong><span>June – August 2019</span><span>Prato</span></div>
-              <div class="timeline__body">
-                <h4>Grip</h4>
-                <p>Production company specialized in toy commercials: managed camera supports, rigging and on-set equipment for camera and lighting.</p>
-              </div>
-            </li>
-          </ol>
-        </article>
-
-        <article class="card reveal" aria-labelledby="other-title">
-          <h3 class="label" id="other-title">Other experience</h3>
-          <ol class="timeline">
-            <li class="timeline__item">
-              <div class="timeline__meta"><strong>Talentform</strong><span>May – July 2023</span><span>Online</span></div>
-              <div class="timeline__body">
-                <h4>Storyboard course</h4>
-                <p>Training aimed at pre-visualizing, through drawing, the sequence of shots for commercials, music videos and short films.</p>
-              </div>
-            </li>
-            <li class="timeline__item">
-              <div class="timeline__meta"><strong>LURT</strong><span>July 2022</span><span>Sicily</span></div>
-              <div class="timeline__body">
-                <h4>Documentary laboratory</h4>
-                <p>Laboratory focused on territorial regeneration, developing real-life filming techniques.</p>
-              </div>
-            </li>
-          </ol>
-        </article>
-      </div>
-
-      <article class="card tools reveal" aria-labelledby="tools-title">
-        <h3 class="label" id="tools-title">Tools</h3>
-        <ul class="tools__list">
-          <li class="tool"><span class="tool__icon"><img src="assets/images/tools/illustrator.svg" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span class="tool__name">Illustrator</span></li>
-          <li class="tool"><span class="tool__icon"><img src="assets/images/tools/photoshop.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span class="tool__name">Photoshop</span></li>
-          <li class="tool"><span class="tool__icon"><img src="assets/images/tools/after-effects.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span class="tool__name">After Effects</span></li>
-          <li class="tool"><span class="tool__icon"><img src="assets/images/tools/indesign.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span class="tool__name">InDesign</span></li>
-          <li class="tool"><span class="tool__icon"><img src="assets/images/tools/premiere-pro.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span class="tool__name">Premiere Pro</span></li>
-          <li class="tool"><span class="tool__icon"><img src="assets/images/tools/xd.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span class="tool__name">Adobe XD</span></li>
-          <li class="tool"><span class="tool__icon"><img src="assets/images/tools/figma.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span class="tool__name">Figma</span></li>
-          <li class="tool"><span class="tool__icon"><img src="assets/images/tools/wordpress.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span class="tool__name">WordPress</span></li>
-          <li class="tool"><span class="tool__icon"><img src="assets/images/tools/blender.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span class="tool__name">Blender</span></li>        </ul>
-      </article>
-    </div>
-  </section>
-
-  <!-- ============ UX/UI PROJECTS ============ -->
-  <section class="section section--projects" id="ux-ui" aria-labelledby="ux-title">
-    <div class="container">
-      <header class="cover reveal">
-        <h2 class="cover__title" id="ux-title">
-          <span class="frame cover__frame"><span class="cover__kicker">Projects</span><span class="text-gold">UX/UI &amp; Web Design</span></span>
-        </h2>
-        <p class="tab tab--down cover__tab">4 projects</p>
-        <p class="cover__lead">Websites, landing pages and digital identities designed around the people who will use them: clear hierarchies, readable content and a visual language consistent with the brand.</p>
-      </header>
-
-      <!-- Project 1 -->
-      <article class="project" id="demo-it" aria-labelledby="p1-title">
-        <div class="project__info">
-          <h3 class="frame project__title reveal" id="p1-title">Demo IT</h3>
-          <div class="card project__desc reveal">
-            <p class="project__type">Website redesign · Logo</p>
+      <!-- Project 1 · Demo IT (images: crops of slide ux-ui-03, to be replaced with single mockups) -->
+      <article class="spread" id="demo-it" aria-labelledby="p1-title">
+        <div class="spread__text">
+          <header class="spread__head">
+            <h3 class="frame spread__title" id="p1-title">Demo IT</h3>
+            <p class="spread__type">Website redesign · Logo</p>
+          </header>
+          <div class="spread__desc">
             <p>For Demo IT SRL, I redesigned the company website to create a more intuitive, clear and brand-aligned user experience. A heuristic analysis identified opportunities to improve usability, visual hierarchy and content communication, with particular attention to mobile responsiveness, readability and effective calls to action.</p>
             <p>In parallel, I developed a modern logo built on fluid geometric shapes that convey connection, innovation and reliability. The result is a minimalist, professional and high-tech design that enhances functionality, visual appeal and user engagement while supporting the company's communication and conversion goals.</p>
           </div>
-          <div class="goals reveal">
+          <div class="goals">
             <h4 class="tab tab--up goals__tab">Goals</h4>
             <ul class="goals__list">
               <li class="goal"><span class="goal__icon"><svg aria-hidden="true"><use href="#g-cube"/></svg></span><span class="goal__text">Innovative and high-tech design</span></li>
@@ -270,25 +170,37 @@
             </ul>
           </div>
         </div>
-        <div class="project__media reveal">
-          <!-- PLACEHOLDER: crop of slide ux-ui-03. Replace with single mockups (desktop site, mobile, logo). -->
-          <a class="media crop crop--slide" href="assets/images/ux-ui/ux-ui-03.webp" data-gallery="demo-it" data-caption="Demo IT — website redesign and new logo">
-            <img src="assets/images/ux-ui/ux-ui-03.webp" alt="Mockup of the Demo IT website on a laptop and a smartphone, the Backup as a Service page, the services section and the new logo" width="1921" height="1080" loading="lazy" decoding="async">
-            <span class="media__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
-          </a>
+        <div class="spread__media">
+          <div class="mosaic">
+            <a class="media media--lead" href="assets/images/ritagli/demo-it-laptop.webp" data-gallery="demo-it" data-caption="Demo IT — the website on a laptop" style="--r: 1.0703">
+              <img src="assets/images/ritagli/demo-it-laptop.webp" alt="The Demo IT website on a laptop held in two hands, open on the Assistance page with a network of connected people" width="548" height="512" loading="lazy" decoding="async">
+              <span class="media__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+            </a>
+            <div class="mosaic__row">
+              <a class="media" href="assets/images/ritagli/demo-it-logo.webp" data-gallery="demo-it" data-caption="Demo IT — the new logo" style="--r: 1.3632"><img src="assets/images/ritagli/demo-it-logo.webp" alt="The new Demo IT logo: two fluid blue shapes around the black wordmark" width="548" height="402" loading="lazy" decoding="async"></a>
+              <a class="media" href="assets/images/ritagli/demo-it-backup.webp" data-gallery="demo-it" data-caption="Demo IT — Backup as a Service page" style="--r: 1.7832"><img src="assets/images/ritagli/demo-it-backup.webp" alt="The Backup as a Service page of the Demo IT website: a dark blue hero with the service icon" width="510" height="286" loading="lazy" decoding="async"></a>
+            </div>
+            <div class="mosaic__row">
+              <a class="media" href="assets/images/ritagli/demo-it-mobile.webp" data-gallery="demo-it" data-caption="Demo IT — the website on a smartphone" style="--r: 1.8085"><img src="assets/images/ritagli/demo-it-mobile.webp" alt="The Demo IT website on a smartphone, open on the subsidised finance page" width="510" height="282" loading="lazy" decoding="async"></a>
+              <a class="media" href="assets/images/ritagli/demo-it-servizi.webp" data-gallery="demo-it" data-caption="Demo IT — services section" style="--r: 1.7832"><img src="assets/images/ritagli/demo-it-servizi.webp" alt="The services section of the Demo IT website, with circular icons" width="510" height="286" loading="lazy" decoding="async"></a>
+            </div>
+            <a class="spread__slide" href="assets/images/ux-ui/ux-ui-03.webp" data-gallery="demo-it" data-caption="Demo IT — full presentation slide" data-alt="Presentation slide of the Demo IT project: the website on a laptop and a smartphone, the Backup as a Service page, the services section and the new logo"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>Full presentation slide</a>
+          </div>
         </div>
       </article>
 
-      <!-- Project 2 -->
-      <article class="project" id="naive-shore" aria-labelledby="p2-title">
-        <div class="project__info">
-          <h3 class="frame project__title reveal" id="p2-title">Naive Shore</h3>
-          <div class="card project__desc reveal">
-            <p class="project__type">Branding · UX/UI · E-commerce</p>
+      <!-- Project 2 · Naive Shore (crops of slide ux-ui-04) -->
+      <article class="spread spread--flip" id="naive-shore" aria-labelledby="p2-title">
+        <div class="spread__text">
+          <header class="spread__head">
+            <h3 class="frame spread__title" id="p2-title">Naive Shore</h3>
+            <p class="spread__type">Branding · UX/UI · E-commerce</p>
+          </header>
+          <div class="spread__desc">
             <p>Naive Shore is a comprehensive branding and UX/UI design project for a handcrafted surfboard brand. The work includes a cohesive visual identity — a custom logo, bespoke board graphics and a colour palette — aligned with the brand's core values: craftsmanship, authenticity and a relaxed lifestyle.</p>
             <p>The website and social media presence were designed to showcase the community, highlight visual content and provide a simple yet immersive digital experience, where aesthetics, storytelling and functionality work together.</p>
           </div>
-          <div class="goals reveal">
+          <div class="goals">
             <h4 class="tab tab--up goals__tab">Goals</h4>
             <ul class="goals__list">
               <li class="goal"><span class="goal__icon"><svg aria-hidden="true"><use href="#g-sun"/></svg></span><span class="goal__text">Welcoming and reassuring style</span></li>
@@ -297,25 +209,36 @@
             </ul>
           </div>
         </div>
-        <div class="project__media reveal">
-          <!-- PLACEHOLDER: crop of slide ux-ui-04. Replace with single mockups. -->
-          <a class="media crop crop--slide" href="assets/images/ux-ui/ux-ui-04.webp" data-gallery="naive-shore" data-caption="Naive Shore — branding and e-commerce">
-            <img src="assets/images/ux-ui/ux-ui-04.webp" alt="Naive Shore e-commerce website on a monitor, a surfboard with custom graphics, the logo construction grid and social posts for the Faded Sunset collection" width="1921" height="1081" loading="lazy" decoding="async">
-            <span class="media__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
-          </a>
+        <div class="spread__media">
+          <div class="mosaic">
+            <div class="mosaic__row">
+              <a class="media" href="assets/images/ritagli/naive-shore-sito.webp" data-gallery="naive-shore" data-caption="Naive Shore — e-commerce website" style="--r: 1.5255">
+                <img src="assets/images/ritagli/naive-shore-sito.webp" alt="The Naive Shore e-commerce website on a desktop monitor, with the Morning Sunshine collection in the hero" width="778" height="510" loading="lazy" decoding="async">
+                <span class="media__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+              </a>
+              <a class="media" href="assets/images/ritagli/naive-shore-tavola.webp" data-gallery="naive-shore" data-caption="Naive Shore — surfboard graphics" style="--r: .7059"><img src="assets/images/ritagli/naive-shore-tavola.webp" alt="A Naive Shore surfboard with custom red and white graphics, against an ochre wall" width="360" height="510" loading="lazy" decoding="async"></a>
+            </div>
+            <div class="mosaic__row">
+              <a class="media" href="assets/images/ritagli/naive-shore-logo.webp" data-gallery="naive-shore" data-caption="Naive Shore — logo construction" style="--r: 1.6333"><img src="assets/images/ritagli/naive-shore-logo.webp" alt="Construction grid of the Naive Shore logo: a yellow wordmark crossed by an orange surfboard" width="588" height="360" loading="lazy" decoding="async"></a>
+              <a class="media" href="assets/images/ritagli/naive-shore-social.webp" data-gallery="naive-shore" data-caption="Naive Shore — social posts for the Faded Sunset collection" style="--r: 1.5278"><img src="assets/images/ritagli/naive-shore-social.webp" alt="Naive Shore social posts for the Faded Sunset collection: surfers wearing the brand's clothing" width="550" height="360" loading="lazy" decoding="async"></a>
+            </div>
+            <a class="spread__slide" href="assets/images/ux-ui/ux-ui-04.webp" data-gallery="naive-shore" data-caption="Naive Shore — full presentation slide" data-alt="Presentation slide of the Naive Shore project: the e-commerce website on a monitor, a surfboard with custom graphics, the logo construction grid and social posts for the Faded Sunset collection"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>Full presentation slide</a>
+          </div>
         </div>
       </article>
 
-      <!-- Project 3 -->
-      <article class="project" id="studio-lupi" aria-labelledby="p3-title">
-        <div class="project__info">
-          <h3 class="frame project__title reveal" id="p3-title">Studio Lupi &amp; Associati</h3>
-          <div class="card project__desc reveal">
-            <p class="project__type">Tax advisory firm · One-page website</p>
+      <!-- Project 3 · Studio Lupi & Associati (crops of slide ux-ui-05) -->
+      <article class="spread" id="studio-lupi" aria-labelledby="p3-title">
+        <div class="spread__text">
+          <header class="spread__head">
+            <h3 class="frame spread__title" id="p3-title">Studio Lupi &amp; Associati</h3>
+            <p class="spread__type">Tax advisory firm · One-page website</p>
+          </header>
+          <div class="spread__desc">
             <p>The website was designed as a one-page experience, simplifying navigation and guiding users through a clear, continuous journey that conveys the firm's identity and services at a glance.</p>
             <p>Marble is the primary visual element: it evokes structural solidity and conveys stability and reliability, while its refined texture introduces an elegant, institutional aesthetic that reflects the authority of the profession. The design balances clarity and visual sophistication, creating a trustworthy digital presence aligned with the values of a tax advisory firm.</p>
           </div>
-          <div class="goals reveal">
+          <div class="goals">
             <h4 class="tab tab--up goals__tab">Goals</h4>
             <ul class="goals__list">
               <li class="goal"><span class="goal__icon"><svg aria-hidden="true"><use href="#g-globe"/></svg></span><span class="goal__text">Strong online presence</span></li>
@@ -324,25 +247,33 @@
             </ul>
           </div>
         </div>
-        <div class="project__media reveal">
-          <!-- PLACEHOLDER: crop of slide ux-ui-05. Replace with single mockups. -->
-          <a class="media crop crop--slide" href="assets/images/ux-ui/ux-ui-05.webp" data-gallery="studio-lupi" data-caption="Studio Lupi &amp; Associati — one-page website">
-            <img src="assets/images/ux-ui/ux-ui-05.webp" alt="Mockup of the one-page website for the Lupi &amp; Associati tax advisory firm, with a marble texture" width="1921" height="1080" loading="lazy" decoding="async">
-            <span class="media__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
-          </a>
+        <div class="spread__media">
+          <div class="mosaic">
+            <div class="mosaic mosaic--feature" style="--cols: .89fr 1fr; --rows: 2.2fr 1fr">
+              <a class="media" href="assets/images/ritagli/studio-lupi-pagina.webp" data-gallery="studio-lupi" data-caption="Studio Lupi &amp; Associati — the full one-page layout" style="--r: .5592">
+                <img src="assets/images/ritagli/studio-lupi-pagina.webp" alt="The full one-page layout of the Lupi &amp; Associati website: the hero, About us on a marble background, the services and the contacts" width="548" height="980" loading="lazy" decoding="async">
+                <span class="media__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+              </a>
+              <a class="media" href="assets/images/ritagli/studio-lupi-laptop.webp" data-gallery="studio-lupi" data-caption="Studio Lupi &amp; Associati — the website on a laptop"><img src="assets/images/ritagli/studio-lupi-laptop.webp" alt="The Lupi &amp; Associati website on a laptop, with the team photo in the hero" width="590" height="634" loading="lazy" decoding="async"></a>
+              <a class="media" href="assets/images/ritagli/studio-lupi-contatti.webp" data-gallery="studio-lupi" data-caption="Studio Lupi &amp; Associati — contacts section"><img src="assets/images/ritagli/studio-lupi-contatti.webp" alt="The contacts section of the Lupi &amp; Associati website, on a marble texture with the contact form" width="590" height="286" loading="lazy" decoding="async"></a>
+            </div>
+            <a class="spread__slide" href="assets/images/ux-ui/ux-ui-05.webp" data-gallery="studio-lupi" data-caption="Studio Lupi &amp; Associati — full presentation slide" data-alt="Presentation slide of the one-page website for the Lupi &amp; Associati tax advisory firm, with a marble texture"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>Full presentation slide</a>
+          </div>
         </div>
       </article>
 
-      <!-- Project 4 -->
-      <article class="project" id="weopera" aria-labelledby="p4-title">
-        <div class="project__info">
-          <h3 class="frame project__title reveal" id="p4-title">Weopera landing page</h3>
-          <div class="card project__desc reveal">
-            <p class="project__type">Landing page · Lead generation</p>
+      <!-- Project 4 · Weopera landing page (crops of slide ux-ui-06) -->
+      <article class="spread spread--flip" id="weopera" aria-labelledby="p4-title">
+        <div class="spread__text">
+          <header class="spread__head">
+            <h3 class="frame spread__title" id="p4-title">Weopera landing page</h3>
+            <p class="spread__type">Landing page · Lead generation</p>
+          </header>
+          <div class="spread__desc">
             <p>I designed the landing page for Weopera, an agency specializing in web development, e-commerce and SEO strategies, with the goal of improving user conversion and clearly communicating the value of its services.</p>
             <p>The creative concept revolves around the theme of space, used as a metaphor for the digital growth journey: clients begin in a state of uncertainty and are guided toward measurable results through the agency's expertise. The page is built as a progressive narrative funnel, leading users from initial curiosity to requesting a consultation.</p>
           </div>
-          <div class="goals reveal">
+          <div class="goals">
             <h4 class="tab tab--up goals__tab">Goals</h4>
             <ul class="goals__list">
               <li class="goal"><span class="goal__icon"><svg aria-hidden="true"><use href="#g-target"/></svg></span><span class="goal__text">Converting users into leads</span></li>
@@ -351,221 +282,377 @@
             </ul>
           </div>
         </div>
-        <div class="project__media reveal">
-          <!-- PLACEHOLDER: crop of slide ux-ui-06. Replace with single mockups. -->
-          <a class="media crop crop--slide" href="assets/images/ux-ui/ux-ui-06.webp" data-gallery="weopera" data-caption="Weopera — space-themed landing page">
-            <img src="assets/images/ux-ui/ux-ui-06.webp" alt="Mockup of the space-themed Weopera landing page on different devices" width="1921" height="1080" loading="lazy" decoding="async">
-            <span class="media__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
-          </a>
+        <div class="spread__media">
+          <div class="mosaic">
+            <a class="media media--lead" href="assets/images/ritagli/weopera-desktop.webp" data-gallery="weopera" data-caption="Weopera — the landing page hero on desktop" style="--r: 1.6955">
+              <img src="assets/images/ritagli/weopera-desktop.webp" alt="The hero of the Weopera landing page on desktop: an astronaut floating in space next to the headline" width="746" height="440" loading="lazy" decoding="async">
+              <span class="media__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+            </a>
+            <div class="mosaic__row">
+              <a class="media" href="assets/images/ritagli/weopera-mobile.webp" data-gallery="weopera" data-caption="Weopera — the hero on mobile" style="--r: .6364"><img src="assets/images/ritagli/weopera-mobile.webp" alt="The hero of the Weopera landing page on a mobile screen" width="280" height="440" loading="lazy" decoding="async"></a>
+              <a class="media" href="assets/images/ritagli/weopera-perche.webp" data-gallery="weopera" data-caption="Weopera — the Why choose Weopera section" style="--r: 1.711"><img src="assets/images/ritagli/weopera-perche.webp" alt="The Why choose Weopera section: five rounded cards with red headings" width="746" height="436" loading="lazy" decoding="async"></a>
+              <a class="media" href="assets/images/ritagli/weopera-servizi.webp" data-gallery="weopera" data-caption="Weopera — the services on mobile" style="--r: .6422"><img src="assets/images/ritagli/weopera-servizi.webp" alt="The services section of the Weopera landing page on mobile, with the professional websites card" width="280" height="436" loading="lazy" decoding="async"></a>
+            </div>
+            <a class="spread__slide" href="assets/images/ux-ui/ux-ui-06.webp" data-gallery="weopera" data-caption="Weopera — full presentation slide" data-alt="Presentation slide of the space-themed Weopera landing page on different devices"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>Full presentation slide</a>
+          </div>
         </div>
       </article>
     </div>
   </section>
 
-  <!-- ============ ILLUSTRATION PROJECTS (purple variant) ============ -->
-  <section class="section section--projects theme-ill" id="illustrazione" aria-labelledby="ill-title">
+  <!-- ============ CHAPTER 2 · ILLUSTRATION (purple variant) ============ -->
+  <section class="chapter theme-ill" id="illustrazione" aria-labelledby="ill-title">
     <div class="container">
-      <header class="cover reveal">
-        <h2 class="cover__title" id="ill-title">
-          <span class="frame cover__frame"><span class="cover__kicker">Projects</span><span class="text-gold">Illustration &amp; Storyboard</span></span>
-        </h2>
-        <p class="tab tab--down cover__tab">5 projects</p>
-        <p class="cover__lead">Digital and vector illustration, publishing and visual storytelling: projects in which graphic synthesis becomes narrative.</p>
+      <header class="chapter__head">
+        <div class="chapter__title-wrap">
+          <h2 class="chapter__title" id="ill-title"><span class="frame chapter__frame">Illustration &amp; Storyboard</span></h2>
+          <p class="tab tab--down chapter__tab">5 projects</p>
+        </div>
+        <div class="chapter__intro">
+          <p class="chapter__lead">Digital and vector illustration, publishing and visual storytelling: projects in which graphic synthesis becomes narrative.</p>
+          <nav class="chapter__index" aria-label="Illustration projects">
+            <ul>
+              <li><a href="#lezioni-americane">Six Memos for the Next Millennium</a></li>
+              <li><a href="#calendart">Calendart contest</a></li>
+              <li><a href="#silvano-ferretti">Silvano Ferretti</a></li>
+              <li><a href="#progetti-vari">Various projects</a></li>
+              <li><a href="#storyboard">Storyboard</a></li>
+            </ul>
+          </nav>
+        </div>
       </header>
 
-      <!-- Project 5 -->
-      <article class="project" id="lezioni-americane" aria-labelledby="p5-title">
-        <div class="project__info">
-          <h3 class="frame project__title project__title--long reveal" id="p5-title">Six Memos for the Next Millennium <span class="project__subtitle" lang="it">Lezioni americane</span></h3>
-          <div class="card project__desc reveal">
-            <p class="project__type">Illustrated book · Artistic research</p>
+      <!-- Project 5 · Six Memos (Lezioni americane) -->
+      <article class="spread spread--flip" id="lezioni-americane" aria-labelledby="p5-title">
+        <div class="spread__text">
+          <header class="spread__head">
+            <h3 class="frame spread__title spread__title--long" id="p5-title">Six Memos for the Next Millennium <span class="spread__subtitle" lang="it">Lezioni americane</span></h3>
+            <p class="spread__type">Illustrated book · Artistic research</p>
+          </header>
+          <div class="spread__desc">
             <p>Inspired by Italo Calvino's essay, the project is an experimental artistic research exploring the visual translation of lightness, speed, exactness, visibility and multiplicity through illustration. The visuals are synthetic and atmospheric, built on geometric forms and essential compositions; the same geometric language defines the editorial layout, creating a coherent visual system.</p>
             <p>Grain, like a dust of particles, makes shapes, bodies and atmospheres vibrate and gives the images substance. The editorial concept includes one volume per memo, recognisable by the number on the cover: a dialogue between literature and image that turns abstract concepts into contemporary visual narratives.</p>
           </div>
-          <div class="goals reveal">
+          <div class="goals">
             <h4 class="tab tab--up goals__tab">Goals</h4>
             <ol class="goals__list">
-              <li class="goal"><span class="goal__icon goal__icon--num" aria-hidden="true">01</span><span class="goal__text">Visually translating the concepts of the essay</span></li>
-              <li class="goal"><span class="goal__icon goal__icon--num" aria-hidden="true">02</span><span class="goal__text">Developing evocative digital illustrations</span></li>
-              <li class="goal"><span class="goal__icon goal__icon--num" aria-hidden="true">03</span><span class="goal__text">Maintaining a coherent graphic and editorial style</span></li>
+              <li class="goal"><span class="goal__text">Visually translating the concepts of the essay</span></li>
+              <li class="goal"><span class="goal__text">Developing evocative digital illustrations</span></li>
+              <li class="goal"><span class="goal__text">Maintaining a coherent graphic and editorial style</span></li>
             </ol>
           </div>
         </div>
-        <div class="project__media reveal">
-          <div class="gallery gallery--calvino">
-            <a class="media gallery__wide" href="assets/images/lezioni-americane/lezioni-americane-01.webp" data-gallery="calvino" data-caption="Six Memos — cover of volume 1, Lightness">
+        <div class="spread__media">
+          <div class="mosaic">
+            <a class="media media--lead" href="assets/images/lezioni-americane/lezioni-americane-01.webp" data-gallery="calvino" data-caption="Six Memos — cover of volume 1, Lightness" style="--r: 1.3333">
               <img src="assets/images/lezioni-americane/lezioni-americane-01.webp" alt="Mockup of the volume Lezioni americane – Leggerezza (Lightness): purple cover with a line frame and a spread with an illustration of a man flying over Florence" width="3000" height="2250" loading="lazy" decoding="async">
+              <span class="media__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
             </a>
-            <div class="gallery__strip" role="group" aria-label="The five illustrations of the Lightness chapter">
-            <a class="media" href="assets/images/lezioni-americane/lezioni-americane-02.webp" data-gallery="calvino" data-caption="Lightness — illustration 1">
-              <img src="assets/images/lezioni-americane/lezioni-americane-02.webp" alt="Grainy illustration: a dark sphere in front of a glowing pink halo in a starry sky" width="1400" height="2518" loading="lazy" decoding="async">
-            </a>
-            <a class="media" href="assets/images/lezioni-americane/lezioni-americane-03.webp" data-gallery="calvino" data-caption="Lightness — illustration 2">
-              <img src="assets/images/lezioni-americane/lezioni-americane-03.webp" alt="Vertical illustration from the Lightness series" width="1400" height="2539" loading="lazy" decoding="async">
-            </a>
-            <a class="media" href="assets/images/lezioni-americane/lezioni-americane-04.webp" data-gallery="calvino" data-caption="Lightness — illustration 3">
-              <img src="assets/images/lezioni-americane/lezioni-americane-04.webp" alt="Vertical illustration from the Lightness series" width="1400" height="2536" loading="lazy" decoding="async">
-            </a>
-            <a class="media" href="assets/images/lezioni-americane/lezioni-americane-05.webp" data-gallery="calvino" data-caption="Lightness — illustration 4">
-              <img src="assets/images/lezioni-americane/lezioni-americane-05.webp" alt="Vertical illustration from the Lightness series" width="1400" height="2538" loading="lazy" decoding="async">
-            </a>
-            <a class="media" href="assets/images/lezioni-americane/lezioni-americane-06.webp" data-gallery="calvino" data-caption="Lightness — illustration 5">
-              <img src="assets/images/lezioni-americane/lezioni-americane-06.webp" alt="Vertical illustration from the Lightness series" width="1400" height="2535" loading="lazy" decoding="async">
-            </a>
+            <div class="mosaic__row" role="group" aria-label="The five illustrations of the Lightness chapter">
+              <a class="media" href="assets/images/lezioni-americane/lezioni-americane-02.webp" data-gallery="calvino" data-caption="Lightness — illustration 1" style="--r: .556"><img src="assets/images/lezioni-americane/lezioni-americane-02.webp" alt="Grainy illustration: a dark sphere in front of a glowing pink halo in a starry sky" width="1400" height="2518" loading="lazy" decoding="async"></a>
+              <a class="media" href="assets/images/lezioni-americane/lezioni-americane-03.webp" data-gallery="calvino" data-caption="Lightness — illustration 2" style="--r: .5514"><img src="assets/images/lezioni-americane/lezioni-americane-03.webp" alt="Vertical illustration from the Lightness series" width="1400" height="2539" loading="lazy" decoding="async"></a>
+              <a class="media" href="assets/images/lezioni-americane/lezioni-americane-04.webp" data-gallery="calvino" data-caption="Lightness — illustration 3" style="--r: .552"><img src="assets/images/lezioni-americane/lezioni-americane-04.webp" alt="Vertical illustration from the Lightness series" width="1400" height="2536" loading="lazy" decoding="async"></a>
+              <a class="media" href="assets/images/lezioni-americane/lezioni-americane-05.webp" data-gallery="calvino" data-caption="Lightness — illustration 4" style="--r: .5516"><img src="assets/images/lezioni-americane/lezioni-americane-05.webp" alt="Vertical illustration from the Lightness series" width="1400" height="2538" loading="lazy" decoding="async"></a>
+              <a class="media" href="assets/images/lezioni-americane/lezioni-americane-06.webp" data-gallery="calvino" data-caption="Lightness — illustration 5" style="--r: .5523"><img src="assets/images/lezioni-americane/lezioni-americane-06.webp" alt="Vertical illustration from the Lightness series" width="1400" height="2535" loading="lazy" decoding="async"></a>
             </div>
-            <a class="media gallery__half" href="assets/images/lezioni-americane/lezioni-americane-10.webp" data-gallery="calvino" data-caption="Six Memos — inside pages">
-              <img src="assets/images/lezioni-americane/lezioni-americane-10.webp" alt="Inside pages of the book with typeset text, quotes in blue boxes and a full-page illustration" width="3000" height="2250" loading="lazy" decoding="async">
-            </a>
-            <a class="media gallery__half" href="assets/images/lezioni-americane/lezioni-americane-09.webp" data-gallery="calvino" data-caption="Six Memos — process: from flat colour to luminous grain">
-              <img src="assets/images/lezioni-americane/lezioni-americane-09.webp" alt="Three stages of an illustrated sword: flat colour, grain and the final glow" width="3508" height="2480" loading="lazy" decoding="async">
-            </a>
+            <div class="mosaic__row">
+              <a class="media" href="assets/images/lezioni-americane/lezioni-americane-10.webp" data-gallery="calvino" data-caption="Six Memos — inside pages" style="--r: 1.3333"><img src="assets/images/lezioni-americane/lezioni-americane-10.webp" alt="Inside pages of the book with typeset text, quotes in blue boxes and a full-page illustration" width="3000" height="2250" loading="lazy" decoding="async"></a>
+              <a class="media" href="assets/images/lezioni-americane/lezioni-americane-09.webp" data-gallery="calvino" data-caption="Six Memos — process: from flat colour to luminous grain" style="--r: 1.4145"><img src="assets/images/lezioni-americane/lezioni-americane-09.webp" alt="Three stages of an illustrated sword: flat colour, grain and the final glow" width="3508" height="2480" loading="lazy" decoding="async"></a>
+            </div>
           </div>
         </div>
       </article>
 
-      <!-- Project 6 -->
-      <article class="project" id="calendart" aria-labelledby="p6-title">
-        <div class="project__info">
-          <h3 class="frame project__title reveal" id="p6-title">Calendart contest</h3>
-          <div class="card project__desc reveal">
-            <p class="project__type">Vector illustration · Contest</p>
+      <!-- Project 6 · Calendart contest (crops of slide illustration-portfolio-05: single files still needed) -->
+      <article class="spread" id="calendart" aria-labelledby="p6-title">
+        <div class="spread__text">
+          <header class="spread__head">
+            <h3 class="frame spread__title" id="p6-title">Calendart contest</h3>
+            <p class="spread__type">Vector illustration · Contest</p>
+          </header>
+          <div class="spread__desc">
             <p>Created for a design contest, the illustration uses a modern vector language to celebrate office work, elevating everyday desk routines through an ironic transformation: an ordinary red stapler becomes a symbol of speed, innovation and design excellence.</p>
             <p>In the foreground, a designer sketches the motorcycle's technical details on a drawing board while, above him, the idea takes shape. Sharp geometric lines, bold diagonal cuts and clean colour fields give life to a futuristic motorcycle, where the contrast between metallic greys and vivid red emphasizes its sleek, aerodynamic volumes.</p>
           </div>
-          <div class="goals reveal">
+          <div class="goals">
             <h4 class="tab tab--up goals__tab">Goals</h4>
             <ol class="goals__list">
-              <li class="goal"><span class="goal__icon goal__icon--num" aria-hidden="true">01</span><span class="goal__text">Elevate everyday office objects</span></li>
-              <li class="goal"><span class="goal__icon goal__icon--num" aria-hidden="true">02</span><span class="goal__text">Surprise through ironic paradox</span></li>
-              <li class="goal"><span class="goal__icon goal__icon--num" aria-hidden="true">03</span><span class="goal__text">Highlight the value of design</span></li>
+              <li class="goal"><span class="goal__text">Elevate everyday office objects</span></li>
+              <li class="goal"><span class="goal__text">Surprise through ironic paradox</span></li>
+              <li class="goal"><span class="goal__text">Highlight the value of design</span></li>
             </ol>
           </div>
         </div>
-        <div class="project__media reveal">
-          <!-- PLACEHOLDER: crop of slide illustration-portfolio-05. Single files needed. -->
-          <a class="media crop crop--slide" href="assets/images/illustration-portfolio/illustration-portfolio-05.webp" data-gallery="calendart" data-caption="Calendart contest — the stapler that becomes a motorcycle">
-            <img src="assets/images/illustration-portfolio/illustration-portfolio-05.webp" alt="Vector illustration: a designer draws a futuristic red and grey motorcycle, inspired by a stapler, taking shape above the drawing board" width="1921" height="1080" loading="lazy" decoding="async">
-            <span class="media__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
-          </a>
+        <div class="spread__media">
+          <div class="mosaic">
+            <div class="mosaic__row">
+              <a class="media" href="assets/images/ritagli/calendart-intera.webp" data-gallery="calendart" data-caption="Calendart contest — the full illustration" style="--r: .2878"><img src="assets/images/ritagli/calendart-intera.webp" alt="The full vertical illustration: the red motorcycle and its rider above, the designer sketching at the drawing board below" width="282" height="980" loading="lazy" decoding="async"></a>
+              <a class="media" href="assets/images/ritagli/calendart-moto.webp" data-gallery="calendart" data-caption="Calendart contest — the stapler that becomes a motorcycle" style="--r: .6329">
+                <img src="assets/images/ritagli/calendart-moto.webp" alt="Detail: the futuristic red motorcycle, inspired by a stapler, with the rider in a black suit" width="400" height="632" loading="lazy" decoding="async">
+                <span class="media__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+              </a>
+              <a class="media" href="assets/images/ritagli/calendart-designer.webp" data-gallery="calendart" data-caption="Calendart contest — the designer at the drawing board" style="--r: .6246"><img src="assets/images/ritagli/calendart-designer.webp" alt="Detail: the designer in a cap sketching the motorcycle with a red pencil" width="396" height="634" loading="lazy" decoding="async"></a>
+            </div>
+            <div class="mosaic__row">
+              <a class="media" href="assets/images/ritagli/calendart-dettaglio.webp" data-gallery="calendart" data-caption="Calendart contest — bodywork detail" style="--r: 1.3986"><img src="assets/images/ritagli/calendart-dettaglio.webp" alt="Close-up of the motorcycle's red bodywork and front wheel" width="400" height="286" loading="lazy" decoding="async"></a>
+              <a class="media" href="assets/images/ritagli/calendart-schizzo.webp" data-gallery="calendart" data-caption="Calendart contest — the pencil sketch" style="--r: 1.3846"><img src="assets/images/ritagli/calendart-schizzo.webp" alt="Close-up of the pencil sketch of the motorcycle on the drawing board" width="396" height="286" loading="lazy" decoding="async"></a>
+            </div>
+            <a class="spread__slide" href="assets/images/illustration-portfolio/illustration-portfolio-05.webp" data-gallery="calendart" data-caption="Calendart contest — full presentation slide" data-alt="Vector illustration: a designer draws a futuristic red and grey motorcycle, inspired by a stapler, taking shape above the drawing board"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>Full presentation slide</a>
+          </div>
         </div>
       </article>
 
-      <!-- Project 7 -->
-      <article class="project" id="silvano-ferretti" aria-labelledby="p7-title">
-        <div class="project__info">
-          <h3 class="frame project__title reveal" id="p7-title">Silvano Ferretti</h3>
-          <div class="card project__desc reveal">
-            <p class="project__type">Covers · Editorial illustration</p>
+      <!-- Project 7 · Silvano Ferretti -->
+      <article class="spread spread--flip" id="silvano-ferretti" aria-labelledby="p7-title">
+        <div class="spread__text">
+          <header class="spread__head">
+            <h3 class="frame spread__title" id="p7-title">Silvano Ferretti</h3>
+            <p class="spread__type">Covers · Editorial illustration</p>
+          </header>
+          <div class="spread__desc">
             <p>The three covers designed for Silvano Ferretti celebrate excellence in construction through a minimalist, material-driven visual language. Grainy gradients and textured surfaces evoke concrete, stone and other building materials, creating an almost tactile experience.</p>
             <p>Each cover focuses on a distinct area — interiors, exteriors and swimming pools — using geometric forms and refined, desaturated palettes. The contrast between the bold, structured logo and the tagline “dreams are handmade” expresses the balance between technical expertise, structural solidity and meticulous craftsmanship.</p>
           </div>
-          <div class="goals reveal">
+          <div class="goals">
             <h4 class="tab tab--up goals__tab">Goals</h4>
             <ol class="goals__list">
-              <li class="goal"><span class="goal__icon goal__icon--num" aria-hidden="true">01</span><span class="goal__text">Communicate materiality through visual design</span></li>
-              <li class="goal"><span class="goal__icon goal__icon--num" aria-hidden="true">02</span><span class="goal__text">Evoke tactile sensations through grainy textures</span></li>
-              <li class="goal"><span class="goal__icon goal__icon--num" aria-hidden="true">03</span><span class="goal__text">Highlight products through tactile and visual perception</span></li>
+              <li class="goal"><span class="goal__text">Communicate materiality through visual design</span></li>
+              <li class="goal"><span class="goal__text">Evoke tactile sensations through grainy textures</span></li>
+              <li class="goal"><span class="goal__text">Highlight products through tactile and visual perception</span></li>
             </ol>
           </div>
         </div>
-        <div class="project__media reveal">
-          <div class="gallery gallery--covers">
-            <a class="media" href="assets/images/silvano-ferretti/silvano-ferretti-01.webp" data-gallery="silvano" data-caption="Silvano Ferretti — Interiors cover">
+        <div class="spread__media">
+          <div class="mosaic mosaic--feature" style="--cols: 2fr 1fr">
+            <a class="media" href="assets/images/silvano-ferretti/silvano-ferretti-01.webp" data-gallery="silvano" data-caption="Silvano Ferretti — Interiors cover" style="--r: .7122">
               <img src="assets/images/silvano-ferretti/silvano-ferretti-01.webp" alt="Interiors cover: a craftsman seen from above spreading plaster, on a powder-blue background with the Silvano Ferretti logo and the tagline i sogni sono fatti a mano (dreams are handmade)" width="2482" height="3485" loading="lazy" decoding="async">
+              <span class="media__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
             </a>
-            <a class="media" href="assets/images/silvano-ferretti/silvano-ferretti-02.webp" data-gallery="silvano" data-caption="Silvano Ferretti — Exteriors cover">
-              <img src="assets/images/silvano-ferretti/silvano-ferretti-02.webp" alt="Exteriors cover from the Silvano Ferretti series, grainy illustration with a desaturated palette" width="2482" height="3485" loading="lazy" decoding="async">
-            </a>
-            <a class="media" href="assets/images/silvano-ferretti/silvano-ferretti-03.webp" data-gallery="silvano" data-caption="Silvano Ferretti — Swimming pools cover">
-              <img src="assets/images/silvano-ferretti/silvano-ferretti-03.webp" alt="Swimming pools cover from the Silvano Ferretti series, grainy illustration with a desaturated palette" width="2481" height="3485" loading="lazy" decoding="async">
-            </a>
+            <a class="media" href="assets/images/silvano-ferretti/silvano-ferretti-02.webp" data-gallery="silvano" data-caption="Silvano Ferretti — Exteriors cover"><img src="assets/images/silvano-ferretti/silvano-ferretti-02.webp" alt="Exteriors cover from the Silvano Ferretti series, grainy illustration with a desaturated palette" width="2482" height="3485" loading="lazy" decoding="async"></a>
+            <a class="media" href="assets/images/silvano-ferretti/silvano-ferretti-03.webp" data-gallery="silvano" data-caption="Silvano Ferretti — Swimming pools cover"><img src="assets/images/silvano-ferretti/silvano-ferretti-03.webp" alt="Swimming pools cover from the Silvano Ferretti series, grainy illustration with a desaturated palette" width="2481" height="3485" loading="lazy" decoding="async"></a>
           </div>
         </div>
       </article>
 
-      <!-- Project 8 -->
-      <article class="project" id="progetti-vari" aria-labelledby="p8-title">
-        <div class="project__info">
-          <h3 class="frame project__title reveal" id="p8-title">Various projects</h3>
-          <div class="card project__desc reveal">
-            <p class="project__type">Ghibellino 38 · Basketball Tournament · Space Soda</p>
+      <!-- Project 8 · Various projects -->
+      <article class="spread" id="progetti-vari" aria-labelledby="p8-title">
+        <div class="spread__text">
+          <header class="spread__head">
+            <h3 class="frame spread__title" id="p8-title">Various projects</h3>
+            <p class="spread__type">Ghibellino 38 · Basketball Tournament · Space Soda</p>
+          </header>
+          <div class="spread__desc">
             <p>In “Ghibellino 38” I reinterpret the landscape for a running event: the runner and the hilly road generate dynamic perspective force lines for T-shirts and postcards, using a high-contrast pop colour triad.</p>
             <p>The sense of movement continues in “Basketball Tournament”, where a powerful low-angle perspective monumentalizes the athlete and the intensity of the game. Finally, “Space Soda” offers a pop-cosmic vision: an effervescent bottle rising toward a starry sky. Three projects, one narrative system made of motion, symbolism and visual impact.</p>
           </div>
-          <div class="goals reveal">
+          <div class="goals">
             <h4 class="tab tab--up goals__tab">Goals</h4>
             <ol class="goals__list">
-              <li class="goal"><span class="goal__icon goal__icon--num" aria-hidden="true">01</span><span class="goal__text">Stylistic exercise</span></li>
-              <li class="goal"><span class="goal__icon goal__icon--num" aria-hidden="true">02</span><span class="goal__text">Strengthening synthesis skills</span></li>
-              <li class="goal"><span class="goal__icon goal__icon--num" aria-hidden="true">03</span><span class="goal__text">Search for visual identities</span></li>
+              <li class="goal"><span class="goal__text">Stylistic exercise</span></li>
+              <li class="goal"><span class="goal__text">Strengthening synthesis skills</span></li>
+              <li class="goal"><span class="goal__text">Search for visual identities</span></li>
             </ol>
           </div>
         </div>
-        <div class="project__media reveal">
-          <div class="gallery gallery--various">
-            <a class="media gallery__tall" href="assets/images/space-soda/space-soda-01.webp" data-gallery="various" data-caption="Space Soda">
+        <div class="spread__media">
+          <div class="mosaic mosaic--feature" style="--cols: .91fr 1fr">
+            <a class="media" href="assets/images/space-soda/space-soda-01.webp" data-gallery="various" data-caption="Space Soda" style="--r: .5331">
               <img src="assets/images/space-soda/space-soda-01.webp" alt="Space Soda: a red effervescent bottle rises between yellow and orange trails toward a starry sky with the moon, watched by two blue silhouettes" width="2507" height="4703" loading="lazy" decoding="async">
+              <span class="media__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
             </a>
-            <a class="media" href="assets/images/basketball/basketball-01.webp" data-gallery="various" data-caption="Basketball Tournament">
-              <img src="assets/images/basketball/basketball-01.webp" alt="Basketball Tournament: an athlete in a starting stance seen from below, next to the hoop and the ball, on a red background" width="3765" height="3057" loading="lazy" decoding="async">
-            </a>
-            <a class="media" href="assets/images/ghibellino/ghibellino-38.jpg" data-gallery="various" data-caption="Ghibellino 38">
-              <img src="assets/images/ghibellino/ghibellino-38.jpg" alt="Ghibellino 38: a yellow runner on the hilly road toward a village, in a pop triad of blue, red and yellow" width="541" height="464" loading="lazy" decoding="async">
-            </a>
+            <a class="media" href="assets/images/basketball/basketball-01.webp" data-gallery="various" data-caption="Basketball Tournament"><img src="assets/images/basketball/basketball-01.webp" alt="Basketball Tournament: an athlete in a starting stance seen from below, next to the hoop and the ball, on a red background" width="3765" height="3057" loading="lazy" decoding="async"></a>
+            <a class="media" href="assets/images/ghibellino/ghibellino-38.jpg" data-gallery="various" data-caption="Ghibellino 38"><img src="assets/images/ghibellino/ghibellino-38.jpg" alt="Ghibellino 38: a yellow runner on the hilly road toward a village, in a pop triad of blue, red and yellow" width="541" height="464" loading="lazy" decoding="async"></a>
           </div>
         </div>
       </article>
 
-      <!-- Project 9 -->
-      <article class="project" id="storyboard" aria-labelledby="p9-title">
-        <div class="project__info">
-          <h3 class="frame project__title reveal" id="p9-title">Storyboard</h3>
-          <div class="card project__desc reveal">
-            <p class="project__type">Animation · Advertising · Illustrated publishing</p>
+      <!-- Project 9 · Storyboard -->
+      <article class="spread spread--flip" id="storyboard" aria-labelledby="p9-title">
+        <div class="spread__text">
+          <header class="spread__head">
+            <h3 class="frame spread__title" id="p9-title">Storyboard</h3>
+            <p class="spread__type">Animation · Advertising · Illustrated publishing</p>
+          </header>
+          <div class="spread__desc">
             <p>In addition to illustration projects, I developed storyboards for animation, advertising and illustrated publishing, constructing visual sequences that define narrative rhythm, framing, character movement and scene atmosphere.</p>
             <p>Sketches and project boards support the creative and production phases, making it possible to visualize ideas before final execution. This work deepened my understanding of cinematic language and visual synthesis, combining drawing with attention to storytelling, continuity and the clarity of the visual narrative.</p>
           </div>
-          <div class="goals reveal">
+          <div class="goals">
             <h4 class="tab tab--up goals__tab">Goals</h4>
             <ol class="goals__list">
-              <li class="goal"><span class="goal__icon goal__icon--num" aria-hidden="true">01</span><span class="goal__text">Structuring visual storytelling</span></li>
-              <li class="goal"><span class="goal__icon goal__icon--num" aria-hidden="true">02</span><span class="goal__text">Visualizing ideas and scenes</span></li>
-              <li class="goal"><span class="goal__icon goal__icon--num" aria-hidden="true">03</span><span class="goal__text">Coordinating rhythm and framing</span></li>
+              <li class="goal"><span class="goal__text">Structuring visual storytelling</span></li>
+              <li class="goal"><span class="goal__text">Visualizing ideas and scenes</span></li>
+              <li class="goal"><span class="goal__text">Coordinating rhythm and framing</span></li>
             </ol>
           </div>
         </div>
-        <div class="project__media reveal">
-          <div class="gallery gallery--boards">
-            <a class="media" href="assets/images/storyboard/storyboard-01.jpg" data-gallery="storyboard" data-caption="Storyboard — pencil office sequence">
-              <img src="assets/images/storyboard/storyboard-01.jpg" alt="Pencil storyboard board with nine panels: an office, a man in a hat and a colleague, with red and green arrows showing camera and character movements" width="1800" height="1210" loading="lazy" decoding="async">
-            </a>
-            <a class="media" href="assets/images/storyboard/storyboard-02.jpg" data-gallery="storyboard" data-caption="Storyboard — commercial">
-              <img src="assets/images/storyboard/storyboard-02.jpg" alt="Storyboard board with nine panels: two men in jackets react in surprise, a parcel falls and opens, red motion arrows" width="1800" height="1213" loading="lazy" decoding="async">
-            </a>
-            <a class="media" href="assets/images/storyboard/storyboard-03.jpg" data-gallery="storyboard" data-caption="Colour storyboard — Caffè Sonata, board 1">
+        <div class="spread__media">
+          <div class="mosaic">
+            <a class="media media--lead media--board" href="assets/images/storyboard/storyboard-03.jpg" data-gallery="storyboard" data-caption="Colour storyboard — Caffè Sonata, board 1" style="--r: 1.4864">
               <img src="assets/images/storyboard/storyboard-03.jpg" alt="Colour storyboard for a coffee commercial: a plantation, flowering coffee branches, people at work drinking a small cup of coffee" width="1800" height="1211" loading="lazy" decoding="async">
+              <span class="media__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
             </a>
-            <a class="media" href="assets/images/storyboard/storyboard-04.jpg" data-gallery="storyboard" data-caption="Colour storyboard — Caffè Sonata, board 2">
-              <img src="assets/images/storyboard/storyboard-04.jpg" alt="Second colour board of the commercial: coffee beans, grinding, the espresso pouring into the cup and the Caffè Sonata package" width="1800" height="793" loading="lazy" decoding="async">
-            </a>
+            <div class="mosaic__row">
+              <a class="media media--board" href="assets/images/storyboard/storyboard-01.jpg" data-gallery="storyboard" data-caption="Storyboard — pencil office sequence" style="--r: 1.4876"><img src="assets/images/storyboard/storyboard-01.jpg" alt="Pencil storyboard board with nine panels: an office, a man in a hat and a colleague, with red and green arrows showing camera and character movements" width="1800" height="1210" loading="lazy" decoding="async"></a>
+              <a class="media media--board" href="assets/images/storyboard/storyboard-02.jpg" data-gallery="storyboard" data-caption="Storyboard — commercial" style="--r: 1.4839"><img src="assets/images/storyboard/storyboard-02.jpg" alt="Storyboard board with nine panels: two men in jackets react in surprise, a parcel falls and opens, red motion arrows" width="1800" height="1213" loading="lazy" decoding="async"></a>
+            </div>
+            <a class="media media--wide media--board" href="assets/images/storyboard/storyboard-04.jpg" data-gallery="storyboard" data-caption="Colour storyboard — Caffè Sonata, board 2" style="--r: 2.2699"><img src="assets/images/storyboard/storyboard-04.jpg" alt="Second colour board of the commercial: coffee beans, grinding, the espresso pouring into the cup and the Caffè Sonata package" width="1800" height="793" loading="lazy" decoding="async"></a>
           </div>
         </div>
       </article>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="chi-sono" aria-labelledby="about-title">
+    <div class="container about__grid">
+      <figure class="about__figure">
+        <span class="about__photo"><img src="assets/images/profilo.jpg" alt="Portrait of Leonardo Ferretti" width="900" height="900" loading="lazy" decoding="async"></span>
+        <figcaption class="tab tab--down about__tab">Tuscany, Italy</figcaption>
+      </figure>
+      <div class="about__text">
+        <h2 class="label" id="about-title">About me</h2>
+        <p class="about__intro">I'm a Graphic and Web Designer with an academic background in Graphic Design &amp; Multimedia and an audiovisual foundation.</p>
+        <p>I specialize in visual identity design, responsive website design and development, and the creation of digital content for web and social media. Video editing and storyboarding complete the way I work: every project starts from an approach that integrates creativity and strategy, to shape images that are not just beautiful, but clear and effective. I also bring AI tools such as Claude into my workflow, to speed up research, copywriting and prototyping, while the design choices remain my own.</p>
+        <ul class="contact-list" aria-label="Contacts">
+          <li><a href="tel:+393342391671"><span class="contact-list__icon"><svg class="glyph" aria-hidden="true"><use href="#c-phone"/></svg></span>+39 334 239 1671</a></li>
+          <li><a href="mailto:gm.leonardo.ferretti@gmail.com"><span class="contact-list__icon"><svg class="glyph" aria-hidden="true"><use href="#c-mail"/></svg></span>gm.leonardo.ferretti<wbr>@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/in/leonardo-ferretti-lf" target="_blank" rel="noopener"><span class="contact-list__icon"><svg class="glyph" aria-hidden="true"><use href="#c-linkedin"/></svg></span>leonardo-ferretti-lf<span class="visually-hidden"> (LinkedIn, opens in a new tab)</span></a></li>
+          <li><a href="https://www.behance.net/leonardferrett" target="_blank" rel="noopener"><span class="contact-list__icon"><svg class="glyph" aria-hidden="true"><use href="#c-behance"/></svg></span>behance.net/leonardferrett<span class="visually-hidden"> (Behance, opens in a new tab)</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BACKGROUND ============ -->
+  <section class="path" id="percorso" aria-labelledby="path-title">
+    <div class="container">
+      <header class="chapter__head">
+        <div class="chapter__title-wrap">
+          <h2 class="chapter__title" id="path-title"><span class="frame chapter__frame">Background</span></h2>
+          <p class="tab tab--down chapter__tab">2013 – present</p>
+        </div>
+        <div class="chapter__intro">
+          <p class="chapter__lead">From film directing to web design: a journey that starts from the moving image and leads to digital design.</p>
+        </div>
+      </header>
+
+      <div class="path__grid">
+        <div class="path__col">
+          <section aria-labelledby="work-title">
+            <h3 class="label" id="work-title">Work experience</h3>
+            <ol class="timeline">
+              <li class="timeline__item">
+                <div class="timeline__meta"><strong>Weopera</strong><span>2024 – present</span><span>Buggiano</span></div>
+                <div class="timeline__body">
+                  <h4>Graphic Design · Web Design</h4>
+                  <p>Design and development of responsive websites, creation of graphic content and social media video editing, managing brand identity and digital communication.</p>
+                </div>
+              </li>
+              <li class="timeline__item">
+                <div class="timeline__meta"><strong>NewtonTrusth</strong><span>May – June 2026</span><span>Remote</span></div>
+                <div class="timeline__body">
+                  <h4>Graphic Design · UX/UI</h4>
+                  <p>Remote role focused on developing the visual identity, digital content and marketing materials for a premium luxury automotive platform.</p>
+                </div>
+              </li>
+              <li class="timeline__item">
+                <div class="timeline__meta"><strong>Freelance</strong><span>2023 – 2024</span></div>
+                <div class="timeline__body">
+                  <h4>Graphic Design · Illustration</h4>
+                  <p>Logo design and illustrated brand identities for events, festivals and private clients.</p>
+                </div>
+              </li>
+              <li class="timeline__item">
+                <div class="timeline__meta"><strong>Diaframma Srl</strong><span>June – August 2019</span><span>Prato</span></div>
+                <div class="timeline__body">
+                  <h4>Grip</h4>
+                  <p>Production company specialized in toy commercials: managed camera supports, rigging and on-set equipment for camera and lighting.</p>
+                </div>
+              </li>
+            </ol>
+          </section>
+        </div>
+
+        <div class="path__col">
+          <section aria-labelledby="edu-title">
+            <h3 class="label" id="edu-title">Education</h3>
+            <ol class="timeline">
+              <li class="timeline__item">
+                <div class="timeline__meta"><strong>LABA</strong><span>2019 – 2023</span><span>Florence</span></div>
+                <div class="timeline__body">
+                  <h4>Graphic Design &amp; Multimedia</h4>
+                  <p>Bachelor's degree programme at the Libera Accademia di Belle Arti, focused on graphic design, web design, UX/UI, digital video, 3D animation and multimedia technologies for the creation of integrated visual projects across different media.</p>
+                </div>
+              </li>
+              <li class="timeline__item">
+                <div class="timeline__meta"><strong>SNCI</strong><span>2018 – 2019</span><span>Florence</span></div>
+                <div class="timeline__body">
+                  <h4>National School of Independent Cinema</h4>
+                  <p>Training focused on editing fundamentals, film grammar and directing, combined with studio shooting techniques.</p>
+                </div>
+              </li>
+              <li class="timeline__item">
+                <div class="timeline__meta"><strong>P. Petrocchi Art High School</strong><span>2013 – 2018</span><span>Pistoia</span></div>
+                <div class="timeline__body">
+                  <h4>Art High School</h4>
+                  <p>Audiovisual and Multimedia specialization.</p>
+                </div>
+              </li>
+            </ol>
+          </section>
+
+          <section aria-labelledby="other-title">
+            <h3 class="label" id="other-title">Other experience</h3>
+            <ol class="timeline">
+              <li class="timeline__item">
+                <div class="timeline__meta"><strong>Talentform</strong><span>May – July 2023</span><span>Online</span></div>
+                <div class="timeline__body">
+                  <h4>Storyboard course</h4>
+                  <p>Training aimed at pre-visualizing, through drawing, the sequence of shots for commercials, music videos and short films.</p>
+                </div>
+              </li>
+              <li class="timeline__item">
+                <div class="timeline__meta"><strong>LURT</strong><span>July 2022</span><span>Sicily</span></div>
+                <div class="timeline__body">
+                  <h4>Documentary laboratory</h4>
+                  <p>Laboratory focused on territorial regeneration, developing real-life filming techniques.</p>
+                </div>
+              </li>
+            </ol>
+          </section>
+        </div>
+      </div>
+
+      <div class="tools">
+        <h3 class="tab tab--up tools__tab" id="tools-title">Tools</h3>
+        <ul class="frame tools__list" aria-labelledby="tools-title">
+          <li class="tool"><span class="tool__icon"><img src="assets/images/tools/illustrator.svg" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span class="tool__name">Illustrator</span></li>
+          <li class="tool"><span class="tool__icon"><img src="assets/images/tools/photoshop.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span class="tool__name">Photoshop</span></li>
+          <li class="tool"><span class="tool__icon"><img src="assets/images/tools/after-effects.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span class="tool__name">After Effects</span></li>
+          <li class="tool"><span class="tool__icon"><img src="assets/images/tools/indesign.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span class="tool__name">InDesign</span></li>
+          <li class="tool"><span class="tool__icon"><img src="assets/images/tools/premiere-pro.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span class="tool__name">Premiere Pro</span></li>
+          <li class="tool"><span class="tool__icon"><img src="assets/images/tools/xd.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span class="tool__name">Adobe XD</span></li>
+          <li class="tool"><span class="tool__icon"><img src="assets/images/tools/figma.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span class="tool__name">Figma</span></li>
+          <li class="tool"><span class="tool__icon"><img src="assets/images/tools/wordpress.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span class="tool__name">WordPress</span></li>
+          <li class="tool"><span class="tool__icon"><img src="assets/images/tools/blender.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span class="tool__name">Blender</span></li>
+        </ul>
+      </div>
     </div>
   </section>
 
   <!-- ============ CLOSING / CONTACT ============ -->
-  <section class="section closing" id="contatti" aria-labelledby="closing-title">
+  <section class="closing" id="contatti" aria-labelledby="closing-title">
     <div class="container">
-      <div class="frame closing__frame reveal">
+      <div class="frame closing__frame">
         <h2 class="closing__title" id="closing-title">Thank you for your time.<br> I would be happy to create the next project with you.</h2>
         <p class="closing__lead">An idea to develop, a brand to build or a website to rethink: write to me and let's talk.</p>
       </div>
-      <ul class="pill-grid reveal">
-        <li><a class="pill" href="tel:+393342391671"><span class="pill__icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span><span class="pill__text">+39 334 239 1671</span></a></li>
-        <li><a class="pill" href="https://www.linkedin.com/in/leonardo-ferretti-lf" target="_blank" rel="noopener"><span class="pill__icon pill__icon--txt" aria-hidden="true">in</span><span class="pill__text">leonardo-ferretti-lf<span class="visually-hidden"> (LinkedIn, opens in a new tab)</span></span></a></li>
-        <li><a class="pill" href="mailto:gm.leonardo.ferretti@gmail.com"><span class="pill__icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span><span class="pill__text">gm.leonardo.ferretti<wbr>@gmail.com</span></a></li>
-        <li><a class="pill" href="https://www.behance.net/leonardferrett" target="_blank" rel="noopener"><span class="pill__icon pill__icon--txt" aria-hidden="true">Bē</span><span class="pill__text">behance.net/leonardferrett<span class="visually-hidden"> (Behance, opens in a new tab)</span></span></a></li>
+      <ul class="pill-grid">
+        <li><a class="pill" href="tel:+393342391671"><span class="pill__icon"><svg class="glyph" aria-hidden="true"><use href="#c-phone"/></svg></span><span class="pill__text">+39 334 239 1671</span></a></li>
+        <li><a class="pill" href="https://www.linkedin.com/in/leonardo-ferretti-lf" target="_blank" rel="noopener"><span class="pill__icon"><svg class="glyph" aria-hidden="true"><use href="#c-linkedin"/></svg></span><span class="pill__text">leonardo-ferretti-lf<span class="visually-hidden"> (LinkedIn, opens in a new tab)</span></span></a></li>
+        <li><a class="pill" href="mailto:gm.leonardo.ferretti@gmail.com"><span class="pill__icon"><svg class="glyph" aria-hidden="true"><use href="#c-mail"/></svg></span><span class="pill__text">gm.leonardo.ferretti<wbr>@gmail.com</span></a></li>
+        <li><a class="pill" href="https://www.behance.net/leonardferrett" target="_blank" rel="noopener"><span class="pill__icon"><svg class="glyph" aria-hidden="true"><use href="#c-behance"/></svg></span><span class="pill__text">behance.net/leonardferrett<span class="visually-hidden"> (Behance, opens in a new tab)</span></span></a></li>
       </ul>
     </div>
   </section>
@@ -585,7 +672,6 @@
 <dialog class="lightbox" aria-label="Image viewer" data-lightbox>
   <div class="lightbox__inner">
     <figure class="lightbox__figure">
-      <img class="lightbox__img" alt="" data-lb-img>
       <figcaption class="lightbox__caption"><span data-lb-caption></span> <span class="lightbox__count" data-lb-count></span></figcaption>
     </figure>
     <button class="lightbox__btn lightbox__btn--close" type="button" data-lb-close aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>

@@ -1,12 +1,11 @@
-/* Leonardo Ferretti — Portfolio (prototipo)
-   Header, menu mobile, cambio lingua, sezione attiva, comparsa allo scroll,
-   Privacy & Cookie Policy, lightbox. Usato sia dalla pagina inglese (principale)
-   sia da quella italiana in it/. */
+/* Leonardo Ferretti — Portfolio v2 «nero/oro» (Due capitoli)
+   Header, menu mobile, sezione attiva, cambio lingua, Privacy & Cookie Policy, lightbox. Usato sia dalla pagina inglese
+   (v2-nero-oro/index.html) sia da quella italiana (v2-nero-oro/it/index.html).
+   L'apertura delle porte e lo scorrimento della giuntura sono solo CSS. */
 (() => {
   'use strict';
 
   const root = document.documentElement;
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const isEn = root.lang === 'en';
 
   /* ---------- Anno nel footer ---------- */
@@ -41,51 +40,42 @@
       toggle.focus();
     }
   });
-  window.matchMedia('(min-width: 900px)').addEventListener('change', (e) => { if (e.matches) setNav(false); });
+  window.matchMedia('(min-width: 1000px)').addEventListener('change', (e) => { if (e.matches) setNav(false); });
 
-  /* ---------- Cambio lingua ----------
-     Le due versioni hanno gli stessi id di sezione (#ux-ui, #contatti…):
-     passando da IT a EN si resta sulla stessa parte della pagina. */
-  document.querySelectorAll('[data-lang-link]').forEach((a) => {
-    a.addEventListener('click', () => {
-      if (location.hash) a.href = a.href.split('#')[0] + location.hash;
-    });
-  });
-
-  /* ---------- Sezione attiva nel menu ---------- */
+  /* ---------- Sezione attiva nel menu ----------
+     Osserva sezioni e progetti in una fascia al centro dello schermo: il più interno vince
+     (un progetto prima della sua sezione). L'id resta in memoria per il cambio lingua,
+     senza toccare l'indirizzo né la cronologia. */
   const navLinks = [...nav.querySelectorAll('a[href^="#"]')];
   const linkById = new Map(navLinks.map((a) => [a.getAttribute('href').slice(1), a]));
+  let currentId = '';
 
   if ('IntersectionObserver' in window) {
+    const inView = new Set();
+    const update = () => {
+      const el = [...inView].sort((a, b) => (a.contains(b) ? 1 : b.contains(a) ? -1 : 0))[0];
+      currentId = el && el.id !== 'top' ? el.id : '';
+      const section = el ? el.closest('section[id]') : null;
+      navLinks.forEach((a) => a.removeAttribute('aria-current'));
+      const link = section && linkById.get(section.id);
+      if (link) link.setAttribute('aria-current', 'location');
+    };
     const spy = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        navLinks.forEach((a) => a.removeAttribute('aria-current'));
-        const link = linkById.get(entry.target.id);
-        if (link) link.setAttribute('aria-current', 'location');
-      });
+      entries.forEach((entry) => (entry.isIntersecting ? inView.add(entry.target) : inView.delete(entry.target)));
+      update();
     }, { rootMargin: '-45% 0px -50% 0px' });
+    document.querySelectorAll('main section[id], main article[id]').forEach((el) => spy.observe(el));
+  }
 
-    linkById.forEach((_, id) => {
-      const section = document.getElementById(id);
-      if (section) spy.observe(section);
+  /* ---------- Cambio lingua ----------
+     Le due versioni hanno gli stessi id (#ux-ui, #demo-it, #contatti…): al clic il link
+     dell'altra lingua punta alla sezione che si sta guardando, altrimenti all'hash dell'indirizzo. */
+  document.querySelectorAll('[data-lang-link]').forEach((a) => {
+    a.addEventListener('click', () => {
+      const id = currentId || location.hash.slice(1);
+      a.href = a.href.split('#')[0] + (id ? `#${id}` : '');
     });
-  }
-
-  /* ---------- Comparsa allo scroll ---------- */
-  const reveals = document.querySelectorAll('.reveal');
-  if (!('IntersectionObserver' in window) || reduceMotion.matches) {
-    reveals.forEach((el) => el.classList.add('is-visible'));
-  } else {
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add('is-visible');
-        io.unobserve(entry.target);
-      });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-    reveals.forEach((el) => io.observe(el));
-  }
+  });
 
   /* ---------- Privacy & Cookie Policy ---------- */
   const policy = document.querySelector('[data-policy]');
@@ -105,11 +95,17 @@
     policy.addEventListener('click', (e) => { if (e.target === policy) closePolicy(); });
   }
 
-  /* ---------- Lightbox ---------- */
+  /* ---------- Lightbox ----------
+     Ogni progetto è un gruppo (data-gallery); l'ultima voce dei progetti UX/UI
+     e di Calendart è la slide completa della presentazione (link di testo con data-alt). */
   const dialog = document.querySelector('[data-lightbox]');
   if (!dialog || typeof dialog.showModal !== 'function') return; // senza <dialog> i link aprono l'immagine
 
-  const lbImg = dialog.querySelector('[data-lb-img]');
+  // l'immagine del visualizzatore nasce qui: nel markup non c'è un <img> senza src
+  const lbImg = document.createElement('img');
+  lbImg.className = 'lightbox__img';
+  lbImg.alt = '';
+  dialog.querySelector('.lightbox__figure').prepend(lbImg);
   const lbCaption = dialog.querySelector('[data-lb-caption]');
   const lbCount = dialog.querySelector('[data-lb-count]');
   const btnPrev = dialog.querySelector('[data-lb-prev]');
@@ -127,17 +123,17 @@
     lbImg.classList.add('is-loading');
     lbImg.onload = () => lbImg.classList.remove('is-loading');
     lbImg.src = link.getAttribute('href');
-    lbImg.alt = thumb ? thumb.alt : '';
+    lbImg.alt = link.dataset.alt || (thumb ? thumb.alt : '');
     lbCaption.textContent = link.dataset.caption || '';
     lbCount.textContent = items.length > 1 ? `${index + 1} / ${items.length}` : '';
     btnPrev.hidden = btnNext.hidden = items.length < 2;
   };
 
   document.addEventListener('click', (e) => {
-    const link = e.target.closest('a.media[data-gallery]');
+    const link = e.target.closest('a[data-gallery]');
     if (!link || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     e.preventDefault();
-    items = [...document.querySelectorAll(`a.media[data-gallery="${link.dataset.gallery}"]`)];
+    items = [...document.querySelectorAll(`a[data-gallery="${link.dataset.gallery}"]`)];
     opener = link;
     show(items.indexOf(link));
     dialog.showModal();
