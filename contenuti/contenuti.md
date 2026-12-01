@@ -37,7 +37,7 @@ Foto profilo: ritaglio presente nelle slide `ux-ui-02.webp` / `illustration-port
 | Azienda | Periodo | Luogo | Ruolo | Descrizione |
 |---|---|---|---|---|
 | Weopera | 2024 – oggi | Buggiano | Graphic design – Web Design | Design and development of responsive websites, creation of graphic content and social media video editing, managing brand identity and digital communication. |
-| NewtonTrusth | Maggio – Giugno 2026 | Remote | Graphic design – UX/UI | Remote role focused on developing visual identity, digital content, and marketing materials for a premium luxury automotive platform. *(solo nella versione UX/UI)* |
+| NewtonThrust | Maggio – Giugno 2026 | Remote | Graphic design – UX/UI | Remote role focused on developing visual identity, digital content, and marketing materials for a premium luxury automotive platform. *(solo nella versione UX/UI)* |
 | Freelance | 2023 – 2024 | — | Graphic design – Illustration | Logo design and illustrated brand identities for events, festivals, and private clients. *(solo nella versione Illustration)* |
 | Diaframma Srl | Giugno – Agosto 2019 | Prato | Grip | Diaframma is a production company specialized in toy commercials. Managed camera supports, rigging, and on-set equipment for camera and lighting. |
 
